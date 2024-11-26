@@ -14,4 +14,4 @@ HitarthBot 5: (Attatched in this repl) tried using Hugging face, had a zip file 
 
 HitarthBot 6: (Attatched in this repl) Extremely successful, used app.thinkstack.ai, the html file Attatched was only the html code for embedding, in short to act fancy. Thinkstack free plan only answers few questions though, and so I'm looking for a better way to do it
 
-HitarthBot 7: in progress (perhaps try and use a huggingface API?)
+HitarthBot 7: in progress, got a HuggingFace API and made a tkinter page to make the app. But it does not yet work.
